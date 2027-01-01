@@ -144,7 +144,7 @@ def normalized_figure(raw):
                 rat_label(ax, rat, (float(t[-1]), float(values[-1])), (max(timepoints) + 1.4, y_text), "left",
                           rat_color)
 
-            # right axis: ELISA values of each rat and their mean
+            # right axis: ELISA values of each rat and their mean, with its own scale in every panel
             ax2 = ax.twinx()
             ax2.set_xlim(ax.get_xlim())
             ax2.set_xticks(ticks)
@@ -165,8 +165,7 @@ def normalized_figure(raw):
             for (rat, v0, _), (rat_color, _), y_text in zip(points, RAT_STYLES,
                                                             label_positions([p[1] for p in points], y_low, y_high)):
                 rat_label(ax2, rat, (0, v0), (min(timepoints) - 1.4, y_text), "right", rat_color)
-            if column == 2:
-                ax2.set_ylabel("ELISA (pM)", fontsize=11 * FONT_SCALE, color="black")
+            ax2.set_ylabel("ELISA (pM)", fontsize=11 * FONT_SCALE, color="black")
             ax2.tick_params(axis="x", which="both", colors="black")
             ax2.tick_params(axis="y", labelsize=9 * FONT_SCALE, colors="black")
             ax2.yaxis.set_minor_locator(AutoMinorLocator(2))
@@ -174,21 +173,20 @@ def normalized_figure(raw):
             ax2.tick_params(axis="y", which="minor", length=1.8, width=0.8, colors="black")
             ax2.spines["right"].set_color("black")
             ax2.spines["top"].set_visible(False)
-            if column != 2:
-                ax2.tick_params(axis="y", labelright=False)
-                ax2.set_yticklabels([])
+            if column != 0:                       # the left axis is the same in every panel
+                ax.tick_params(axis="y", labelleft=False)
 
     ink = "0.30"
     handles = [Line2D([], [], color=ink, lw=1.5, marker="o", markersize=4.2, markeredgecolor="white",
                       markeredgewidth=0.5, label=r"Device, individual rat ($F_i/F_0$, left axis)"),
                Line2D([], [], color=ink, lw=1.4, linestyle=(0, (4, 2.5)), marker="o", markersize=9.5,
                       markeredgecolor="white", markeredgewidth=1.2,
-                      label="ELISA cross validation, individual rat (pM, right axis)"),
+                      label="ELISA calibration points, individual rat (pM, right axis)"),
                Line2D([], [], color="0.45", lw=4.2, marker="o", markersize=11, markerfacecolor="white",
                       markeredgecolor="0.45", markeredgewidth=1.6, label="Device, group mean"),
                Patch(facecolor="0.45", alpha=0.18, label="± SD (device)"),
                Line2D([], [], color=ELISA_GREY, lw=2.0, linestyle=(0, (5, 3)), marker="D", markersize=8.5,
-                      markeredgecolor="white", markeredgewidth=1.0, label="ELISA cross validation, group mean")]
+                      markeredgecolor="white", markeredgewidth=1.0, label="ELISA calibration points, group mean")]
     fig.legend(handles=handles, loc="outside lower center", ncol=3, fontsize=10.5 * FONT_SCALE, frameon=False,
                handlelength=2.8, columnspacing=1.8)
     return fig
