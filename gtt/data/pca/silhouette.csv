@@ -1,0 +1,11 @@
+group_with_rat1,other_group,lz_zdf,silhouette,rank
+Rat1 Rat2 Rat3,Rat7 Rat8 Rat9,True,0.11705929702133867,1
+Rat1 Rat2 Rat7,Rat3 Rat8 Rat9,False,-0.038371511262001175,8
+Rat1 Rat2 Rat8,Rat3 Rat7 Rat9,False,-0.0008556763277548148,5
+Rat1 Rat2 Rat9,Rat3 Rat7 Rat8,False,0.03868304219042241,3
+Rat1 Rat3 Rat7,Rat2 Rat8 Rat9,False,-0.04754554336674808,9
+Rat1 Rat3 Rat8,Rat2 Rat7 Rat9,False,-0.012383883232518883,6
+Rat1 Rat3 Rat9,Rat2 Rat7 Rat8,False,0.028085632678969966,4
+Rat1 Rat7 Rat8,Rat2 Rat3 Rat9,False,0.05550638141936137,2
+Rat1 Rat7 Rat9,Rat2 Rat3 Rat8,False,-0.09152853700887516,10
+Rat1 Rat8 Rat9,Rat2 Rat3 Rat7,False,-0.03577350050056023,7

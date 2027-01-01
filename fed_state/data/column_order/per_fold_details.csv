@@ -1,0 +1,568 @@
+classifier,column_order,fold,rat_id,true_label,pred_label,correct,selected_k,selected_features
+LogReg_L2,0,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_peak_total_excursion
+LogReg_L2,0,2,Rat2,healthy,healthy,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_corrected_5p6; glucagon_auc_glucose_corrected; c_peptide_glucose_efficiency
+LogReg_L2,0,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_rate_max_decrease; glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue
+LogReg_L2,0,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_peak_total_excursion
+LogReg_L2,0,5,Rat5,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_auc_above_baseline; glucagon_kinetics_peak_count
+LogReg_L2,0,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; glucose_avg_mM; corr_c_peptide_glucagon_significant; c_peptide_glucose_efficiency; c_peptide_osc_frequency
+LogReg_L2,0,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_frequency; c_peptide_osc_signal_entropy
+LogReg_L2,0,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_glucose_corrected_5p6
+LogReg_L2,0,9,Rat9,diabetic,diabetic,True,3,insulin_glucose_peak_efficiency; c_peptide_osc_signal_entropy; c_peptide_osc_frequency
+LogReg_L2,1,1,Rat1,healthy,healthy,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+LogReg_L2,1,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_peak_frequency
+LogReg_L2,1,3,Rat3,healthy,healthy,True,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_rate_max_decrease; insulin_glucose_correlation_pvalue; glucagon_auc_glucose_corrected
+LogReg_L2,1,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucagon_rate_max_decrease; glucagon_glucose_corrected_5p6
+LogReg_L2,1,5,Rat5,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; corr_insulin_c_peptide; c_peptide_auc_above_baseline; corr_c_peptide_glucagon
+LogReg_L2,1,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_frequency; corr_insulin_c_peptide
+LogReg_L2,1,7,Rat7,diabetic,diabetic,True,3,glucose_avg_mM; glucagon_auc_glucose_efficiency; insulin_rate_trend_slope
+LogReg_L2,1,8,Rat8,diabetic,diabetic,True,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_rate_trend_r_squared
+LogReg_L2,1,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency; c_peptide_basic_range_raw_pM; c_peptide_auc_glucose_corrected
+LogReg_L2,2,1,Rat1,healthy,healthy,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+LogReg_L2,2,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_kinetics_peak_count; c_peptide_auc_above_baseline; c_peptide_peak_count_above_std
+LogReg_L2,2,3,Rat3,healthy,healthy,True,5,glucagon_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_efficiency; c_peptide_kinetics_mean_decline_rate; c_peptide_osc_signal_entropy
+LogReg_L2,2,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+LogReg_L2,2,5,Rat5,pre-diabetic,pre-diabetic,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; glucagon_auc_glucose_efficiency
+LogReg_L2,2,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_zero_crossings; c_peptide_auc_glucose_corrected
+LogReg_L2,2,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; insulin_rate_trend_slope; c_peptide_peak_count_above_std; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+LogReg_L2,2,8,Rat8,diabetic,healthy,False,3,corr_insulin_c_peptide; glucagon_auc_glucose_corrected; insulin_glucose_correlation_pvalue
+LogReg_L2,2,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; insulin_glucose_peak_efficiency; glucose_avg_mM
+LogReg_L2,3,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_basic_range_raw_pM
+LogReg_L2,3,2,Rat2,healthy,healthy,True,3,insulin_glucose_corrected_5p6; c_peptide_kinetics_peak_count; glucose_avg_mM
+LogReg_L2,3,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_peak_total_excursion
+LogReg_L2,3,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_glucose_corrected_5p6
+LogReg_L2,3,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; corr_insulin_c_peptide; glucagon_auc_glucose_corrected; corr_insulin_glucagon_partial; c_peptide_basic_range_raw_pM
+LogReg_L2,3,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_osc_zero_crossings; c_peptide_glucose_corrected_5p6
+LogReg_L2,3,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope; glucagon_osc_pattern_regularity; c_peptide_osc_signal_entropy; c_peptide_peak_total_excursion
+LogReg_L2,3,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_auc_glucose_efficiency
+LogReg_L2,3,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_efficiency; c_peptide_auc_above_baseline; insulin_rate_mean_absolute
+LogReg_L2,4,1,Rat1,healthy,healthy,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_variability; corr_insulin_c_peptide; c_peptide_peak_total_excursion
+LogReg_L2,4,2,Rat2,healthy,healthy,True,5,insulin_glucose_corrected_5p6; glucagon_osc_rhythmicity_index; glucose_avg_mM; c_peptide_basic_range_raw_pM; c_peptide_osc_signal_entropy
+LogReg_L2,4,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_efficiency; insulin_glucose_correlation_pvalue; glucagon_glucose_efficiency; c_peptide_rate_max_decrease; glucagon_auc_glucose_corrected
+LogReg_L2,4,4,Rat4,pre-diabetic,pre-diabetic,True,3,glucagon_auc_glucose_corrected; glucose_avg_mM; corr_insulin_c_peptide
+LogReg_L2,4,5,Rat5,pre-diabetic,pre-diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_auc_above_baseline
+LogReg_L2,4,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_osc_signal_entropy; c_peptide_glucose_corrected_5p6; c_peptide_osc_frequency; glucose_avg_mM
+LogReg_L2,4,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_frequency; beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope
+LogReg_L2,4,8,Rat8,diabetic,diabetic,True,3,c_peptide_peak_total_excursion; glucose_avg_mM; insulin_rate_trend_r_squared
+LogReg_L2,4,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_glucose_peak_efficiency; c_peptide_basic_range_raw_pM
+LogReg_L2,5,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_variability; c_peptide_osc_signal_entropy; insulin_peak_total_excursion
+LogReg_L2,5,2,Rat2,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_peak_count_above_std; glucagon_osc_rhythmicity_index; c_peptide_basic_range_raw_pM
+LogReg_L2,5,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_glucose_corrected_5p6
+LogReg_L2,5,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_peak_total_excursion
+LogReg_L2,5,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; c_peptide_osc_signal_entropy; beta_cell_insulin_cpeptide_correlation; glucagon_glucose_efficiency
+LogReg_L2,5,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_glucose_corrected_5p6
+LogReg_L2,5,7,Rat7,diabetic,diabetic,True,5,insulin_rate_trend_slope; glucose_avg_mM; corr_insulin_c_peptide; c_peptide_peak_total_excursion; c_peptide_peak_count_above_std
+LogReg_L2,5,8,Rat8,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; glucagon_glucose_efficiency; glucose_avg_mM; c_peptide_auc_above_baseline
+LogReg_L2,5,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_basic_range_raw_pM; corr_c_peptide_glucagon_pvalue
+LogReg_L2,6,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_mean_absolute; c_peptide_rate_trend_slope; c_peptide_osc_signal_entropy
+LogReg_L2,6,2,Rat2,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_glucose_peak_efficiency; c_peptide_peak_frequency; c_peptide_auc_above_baseline; glucagon_osc_rhythmicity_index
+LogReg_L2,6,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_peak_total_excursion; c_peptide_rate_max_decrease; corr_c_peptide_glucagon_pvalue
+LogReg_L2,6,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+LogReg_L2,6,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_signal_entropy; glucagon_glucose_corrected_5p6; corr_c_peptide_glucagon
+LogReg_L2,6,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM
+LogReg_L2,6,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+LogReg_L2,6,8,Rat8,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_corrected; insulin_glucose_correlation_pvalue
+LogReg_L2,6,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_osc_signal_entropy; insulin_auc_glucose_efficiency
+LogReg_L2,7,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_auc_above_baseline; insulin_osc_signal_entropy; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+LogReg_L2,7,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count
+LogReg_L2,7,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_osc_signal_entropy
+LogReg_L2,7,4,Rat4,pre-diabetic,healthy,False,5,glucagon_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_efficiency; corr_insulin_c_peptide; insulin_kinetics_mean_decline_rate
+LogReg_L2,7,5,Rat5,pre-diabetic,pre-diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_auc_above_baseline; corr_c_peptide_glucagon_pvalue; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,7,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM
+LogReg_L2,7,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_peak_total_excursion; c_peptide_osc_signal_entropy; c_peptide_kinetics_peak_count
+LogReg_L2,7,8,Rat8,diabetic,healthy,False,3,glucagon_auc_glucose_corrected; corr_insulin_c_peptide; insulin_glucose_correlation_pvalue
+LogReg_L2,7,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+LogReg_L2,8,1,Rat1,healthy,healthy,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; c_peptide_osc_frequency; insulin_osc_signal_entropy; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,8,2,Rat2,healthy,pre-diabetic,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_osc_rhythmicity_index; glucagon_glucose_corrected_5p6
+LogReg_L2,8,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; insulin_glucose_correlation_pvalue; c_peptide_peak_total_excursion
+LogReg_L2,8,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; insulin_kinetics_mean_decline_rate; glucagon_auc_above_baseline
+LogReg_L2,8,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; c_peptide_kinetics_peak_count; c_peptide_basic_range_raw_pM
+LogReg_L2,8,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM
+LogReg_L2,8,7,Rat7,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope
+LogReg_L2,8,8,Rat8,diabetic,healthy,False,3,corr_insulin_c_peptide; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6
+LogReg_L2,8,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_peak_total_excursion; insulin_auc_glucose_corrected
+LogReg_L2,9,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_auc_above_baseline
+LogReg_L2,9,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_auc_above_baseline; c_peptide_kinetics_peak_count; glucagon_auc_glucose_efficiency
+LogReg_L2,9,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; glucose_avg_mM; insulin_glucose_correlation_pvalue
+LogReg_L2,9,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+LogReg_L2,9,5,Rat5,pre-diabetic,pre-diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_glucose_corrected_5p6
+LogReg_L2,9,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; c_peptide_kinetics_mean_rise_time
+LogReg_L2,9,7,Rat7,diabetic,healthy,False,5,corr_insulin_c_peptide; c_peptide_osc_signal_entropy; insulin_rate_trend_slope; c_peptide_kinetics_peak_count; c_peptide_peak_total_excursion
+LogReg_L2,9,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; glucose_avg_mM
+LogReg_L2,9,9,Rat9,diabetic,healthy,False,5,insulin_glucose_peak_efficiency; corr_c_peptide_glucagon_pvalue; c_peptide_osc_signal_entropy; insulin_glucose_efficiency; c_peptide_peak_total_excursion
+LogReg_L2,10,1,Rat1,healthy,healthy,True,3,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; glucose_avg_mM
+LogReg_L2,10,2,Rat2,healthy,pre-diabetic,False,5,c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; insulin_glucose_efficiency; glucose_avg_mM; c_peptide_basic_range_raw_pM
+LogReg_L2,10,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; glucagon_auc_glucose_efficiency
+LogReg_L2,10,4,Rat4,pre-diabetic,healthy,False,5,glucagon_glucose_peak_efficiency; glucose_avg_mM; c_peptide_basic_range_raw_pM; insulin_glucose_sensitivity; glucagon_auc_glucose_corrected
+LogReg_L2,10,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_peak_total_excursion
+LogReg_L2,10,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_zero_crossings; glucose_avg_mM; c_peptide_glucose_corrected_5p6
+LogReg_L2,10,7,Rat7,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope
+LogReg_L2,10,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_corrected_5p6; insulin_glucose_correlation_pvalue; glucose_avg_mM
+LogReg_L2,10,9,Rat9,diabetic,healthy,False,3,c_peptide_peak_total_excursion; glucose_avg_mM; c_peptide_osc_signal_entropy
+LogReg_L2,11,1,Rat1,healthy,healthy,True,3,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_zero_crossings
+LogReg_L2,11,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count
+LogReg_L2,11,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; c_peptide_rate_max_decrease; c_peptide_osc_signal_entropy
+LogReg_L2,11,4,Rat4,pre-diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; glucagon_auc_glucose_corrected
+LogReg_L2,11,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_efficiency; corr_c_peptide_glucagon_pvalue; c_peptide_auc_above_baseline
+LogReg_L2,11,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_glucose_corrected_5p6
+LogReg_L2,11,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; c_peptide_osc_frequency; insulin_rate_trend_slope; c_peptide_kinetics_peak_count; c_peptide_peak_total_excursion
+LogReg_L2,11,8,Rat8,diabetic,diabetic,True,3,insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; glucose_avg_mM
+LogReg_L2,11,9,Rat9,diabetic,diabetic,True,5,c_peptide_osc_signal_entropy; insulin_auc_glucose_efficiency; c_peptide_osc_frequency; c_peptide_auc_glucose_corrected; insulin_rate_mean_absolute
+LogReg_L2,12,1,Rat1,healthy,healthy,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_variability; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+LogReg_L2,12,2,Rat2,healthy,healthy,True,5,glucagon_glucose_efficiency; c_peptide_peak_frequency; insulin_auc_glucose_corrected; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,12,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; c_peptide_kinetics_mean_decline_rate
+LogReg_L2,12,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+LogReg_L2,12,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_basic_range_raw_pM
+LogReg_L2,12,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy
+LogReg_L2,12,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_signal_entropy; c_peptide_kinetics_peak_count
+LogReg_L2,12,8,Rat8,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy
+LogReg_L2,12,9,Rat9,diabetic,healthy,False,3,insulin_glucose_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+LogReg_L2,13,1,Rat1,healthy,diabetic,False,3,beta_cell_insulin_cpeptide_correlation; glucagon_kinetics_mean_rise_time; insulin_auc_above_baseline
+LogReg_L2,13,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; c_peptide_peak_count_above_std; insulin_auc_glucose_corrected
+LogReg_L2,13,3,Rat3,healthy,diabetic,False,5,c_peptide_peak_total_excursion; c_peptide_kinetics_mean_decline_time; c_peptide_kinetics_mean_decline_rate; c_peptide_osc_frequency; glucagon_glucose_efficiency
+LogReg_L2,13,4,Rat4,pre-diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; glucagon_auc_glucose_corrected
+LogReg_L2,13,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_kinetics_peak_frequency
+LogReg_L2,13,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_osc_signal_entropy; c_peptide_auc_glucose_corrected; glucose_avg_mM; c_peptide_osc_zero_crossings
+LogReg_L2,13,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_zero_crossings; insulin_kinetics_mean_decline_rate; glucagon_auc_glucose_corrected; corr_insulin_c_peptide
+LogReg_L2,13,8,Rat8,diabetic,healthy,False,5,glucagon_glucose_efficiency; beta_cell_insulin_cpeptide_correlation; c_peptide_kinetics_mean_decline_time; insulin_glucose_correlation_pvalue; c_peptide_basic_range_raw_pM
+LogReg_L2,13,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_glucose_efficiency; insulin_glucose_corrected_5p6; corr_c_peptide_glucagon_pvalue
+LogReg_L2,14,1,Rat1,healthy,healthy,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_osc_zero_crossings; insulin_auc_above_baseline; corr_insulin_c_peptide
+LogReg_L2,14,2,Rat2,healthy,healthy,True,3,insulin_glucose_peak_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+LogReg_L2,14,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_basic_range_raw_pM
+LogReg_L2,14,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_corrected
+LogReg_L2,14,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; c_peptide_peak_total_excursion; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,14,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_zero_crossings; c_peptide_osc_signal_entropy; glucose_avg_mM
+LogReg_L2,14,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope; c_peptide_kinetics_peak_frequency; glucose_avg_mM; corr_insulin_c_peptide
+LogReg_L2,14,8,Rat8,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_glucose_correlation_pvalue
+LogReg_L2,14,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_glucose_peak_efficiency; insulin_rate_mean_absolute; insulin_glucose_efficiency
+LogReg_L2,15,1,Rat1,healthy,healthy,True,3,glucose_avg_mM; insulin_basic_range_raw_pM; c_peptide_auc_above_baseline
+LogReg_L2,15,2,Rat2,healthy,pre-diabetic,False,5,insulin_auc_glucose_corrected; glucose_avg_mM; c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; glucagon_auc_glucose_efficiency
+LogReg_L2,15,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_rate_max_decrease; insulin_glucose_correlation_pvalue; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,15,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_rate_max_decrease; glucagon_glucose_efficiency; glucagon_peak_max_prominence
+LogReg_L2,15,5,Rat5,pre-diabetic,healthy,False,3,glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_kinetics_mean_rise_time
+LogReg_L2,15,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM; corr_insulin_c_peptide; insulin_kinetics_peak_count
+LogReg_L2,15,7,Rat7,diabetic,healthy,False,5,corr_insulin_c_peptide; insulin_rate_trend_slope; c_peptide_peak_count_above_std; glucagon_osc_pattern_regularity; c_peptide_osc_signal_entropy
+LogReg_L2,15,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,15,9,Rat9,diabetic,healthy,False,3,insulin_auc_glucose_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+LogReg_L2,16,1,Rat1,healthy,healthy,True,5,corr_insulin_c_peptide; glucose_avg_mM; corr_insulin_c_peptide_significant; insulin_rate_variability; c_peptide_auc_above_baseline
+LogReg_L2,16,2,Rat2,healthy,pre-diabetic,False,3,glucose_avg_mM; insulin_glucose_efficiency; glucagon_osc_rhythmicity_index
+LogReg_L2,16,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_correlation_pvalue
+LogReg_L2,16,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_responsiveness; corr_insulin_c_peptide_pvalue; insulin_glucose_peak_efficiency
+LogReg_L2,16,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucagon_glucose_corrected_5p6; corr_c_peptide_glucagon_pvalue; beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_osc_signal_entropy
+LogReg_L2,16,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_zero_crossings; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,16,7,Rat7,diabetic,diabetic,True,3,insulin_rate_trend_slope; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,16,8,Rat8,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; insulin_glucose_correlation_pvalue; c_peptide_peak_total_excursion; corr_insulin_c_peptide; c_peptide_kinetics_mean_decline_time
+LogReg_L2,16,9,Rat9,diabetic,healthy,False,3,c_peptide_peak_total_excursion; glucose_avg_mM; c_peptide_osc_signal_entropy
+LogReg_L2,17,1,Rat1,healthy,healthy,True,3,glucose_avg_mM; corr_insulin_c_peptide; insulin_rate_variability
+LogReg_L2,17,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_peak_count_above_std
+LogReg_L2,17,3,Rat3,healthy,diabetic,False,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_rate_max_decrease; glucagon_auc_glucose_efficiency; c_peptide_kinetics_mean_decline_time
+LogReg_L2,17,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_glucose_responsiveness
+LogReg_L2,17,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_corrected; glucagon_kinetics_mean_rise_time
+LogReg_L2,17,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_glucose_efficiency; glucagon_auc_glucose_efficiency; c_peptide_osc_frequency; glucose_avg_mM
+LogReg_L2,17,7,Rat7,diabetic,diabetic,True,3,corr_insulin_c_peptide; c_peptide_osc_frequency; insulin_rate_trend_slope
+LogReg_L2,17,8,Rat8,diabetic,healthy,False,5,corr_insulin_c_peptide; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy; c_peptide_auc_above_baseline; beta_cell_insulin_cpeptide_correlation
+LogReg_L2,17,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+LogReg_L2,18,1,Rat1,healthy,healthy,True,5,corr_insulin_c_peptide; insulin_auc_above_baseline; glucose_avg_mM; c_peptide_osc_signal_entropy; c_peptide_auc_above_baseline
+LogReg_L2,18,2,Rat2,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_glucose_peak_efficiency; c_peptide_peak_count_above_std; glucagon_osc_rhythmicity_index; c_peptide_peak_total_excursion
+LogReg_L2,18,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; glucagon_auc_glucose_efficiency
+LogReg_L2,18,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_glucose_responsiveness
+LogReg_L2,18,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_auc_above_baseline
+LogReg_L2,18,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM; corr_insulin_c_peptide; c_peptide_auc_glucose_efficiency
+LogReg_L2,18,7,Rat7,diabetic,diabetic,True,3,insulin_rate_trend_slope; beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy
+LogReg_L2,18,8,Rat8,diabetic,diabetic,True,3,insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; glucose_avg_mM
+LogReg_L2,18,9,Rat9,diabetic,healthy,False,5,glucose_avg_mM; insulin_auc_glucose_efficiency; c_peptide_glucose_efficiency; c_peptide_auc_above_baseline; insulin_glucose_peak_efficiency
+LogReg_L2,19,1,Rat1,healthy,diabetic,False,5,beta_cell_insulin_cpeptide_correlation; c_peptide_rate_trend_slope; insulin_auc_above_baseline; glucagon_glucose_corrected_5p6; c_peptide_osc_frequency
+LogReg_L2,19,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_auc_glucose_efficiency; c_peptide_peak_count_above_std; c_peptide_osc_signal_entropy; c_peptide_glucose_corrected_5p6
+LogReg_L2,19,3,Rat3,healthy,healthy,True,5,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; c_peptide_rate_max_decrease; c_peptide_osc_signal_entropy; glucagon_glucose_corrected_5p6
+LogReg_L2,19,4,Rat4,pre-diabetic,healthy,False,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; insulin_glucose_responsiveness; glucagon_glucose_peak_efficiency; insulin_kinetics_mean_decline_rate
+LogReg_L2,19,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_peak_total_excursion
+LogReg_L2,19,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; insulin_kinetics_peak_count; c_peptide_osc_frequency; c_peptide_auc_glucose_efficiency
+LogReg_L2,19,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_trend_slope; c_peptide_basic_range_raw_pM; glucose_avg_mM
+LogReg_L2,19,8,Rat8,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6
+LogReg_L2,19,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_auc_glucose_corrected; glucagon_auc_glucose_corrected
+LogReg_L2,20,1,Rat1,healthy,healthy,True,5,glucose_avg_mM; corr_insulin_c_peptide; insulin_auc_above_baseline; c_peptide_auc_above_baseline; c_peptide_osc_signal_entropy
+LogReg_L2,20,2,Rat2,healthy,pre-diabetic,False,5,insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; glucagon_auc_glucose_efficiency; glucose_avg_mM
+LogReg_L2,20,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; glucose_avg_mM; c_peptide_kinetics_mean_decline_rate
+LogReg_L2,20,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucagon_rate_max_decrease; glucose_avg_mM
+LogReg_L2,20,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_kinetics_peak_frequency
+LogReg_L2,20,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_auc_glucose_corrected; c_peptide_osc_zero_crossings
+LogReg_L2,20,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_frequency; c_peptide_peak_total_excursion
+LogReg_L2,20,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_frequency
+LogReg_L2,20,9,Rat9,diabetic,diabetic,True,5,glucose_avg_mM; c_peptide_peak_total_excursion; insulin_glucose_corrected_5p6; c_peptide_osc_frequency; c_peptide_osc_signal_entropy
+SVM_linear,0,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_peak_total_excursion
+SVM_linear,0,2,Rat2,healthy,healthy,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_corrected_5p6; glucagon_auc_glucose_corrected; c_peptide_glucose_efficiency
+SVM_linear,0,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_rate_max_decrease; glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue
+SVM_linear,0,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_peak_total_excursion
+SVM_linear,0,5,Rat5,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_auc_above_baseline; glucagon_kinetics_peak_count
+SVM_linear,0,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; glucose_avg_mM; corr_c_peptide_glucagon_significant; c_peptide_glucose_efficiency; c_peptide_osc_frequency
+SVM_linear,0,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_frequency; c_peptide_osc_signal_entropy
+SVM_linear,0,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_glucose_corrected_5p6
+SVM_linear,0,9,Rat9,diabetic,diabetic,True,3,insulin_glucose_peak_efficiency; c_peptide_osc_signal_entropy; c_peptide_osc_frequency
+SVM_linear,1,1,Rat1,healthy,diabetic,False,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+SVM_linear,1,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_peak_frequency
+SVM_linear,1,3,Rat3,healthy,healthy,True,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_rate_max_decrease; insulin_glucose_correlation_pvalue; glucagon_auc_glucose_corrected
+SVM_linear,1,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucagon_rate_max_decrease; glucagon_glucose_corrected_5p6
+SVM_linear,1,5,Rat5,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; corr_insulin_c_peptide; c_peptide_auc_above_baseline; corr_c_peptide_glucagon
+SVM_linear,1,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; glucose_avg_mM
+SVM_linear,1,7,Rat7,diabetic,diabetic,True,3,glucose_avg_mM; glucagon_auc_glucose_efficiency; insulin_rate_trend_slope
+SVM_linear,1,8,Rat8,diabetic,diabetic,True,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_rate_trend_r_squared; corr_insulin_c_peptide; glucagon_glucose_efficiency
+SVM_linear,1,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+SVM_linear,2,1,Rat1,healthy,diabetic,False,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+SVM_linear,2,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_kinetics_peak_count; c_peptide_auc_above_baseline; c_peptide_peak_count_above_std
+SVM_linear,2,3,Rat3,healthy,healthy,True,5,glucagon_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_efficiency; c_peptide_kinetics_mean_decline_rate; c_peptide_osc_signal_entropy
+SVM_linear,2,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+SVM_linear,2,5,Rat5,pre-diabetic,pre-diabetic,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; glucagon_auc_glucose_efficiency
+SVM_linear,2,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_zero_crossings; c_peptide_auc_glucose_corrected
+SVM_linear,2,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; insulin_rate_trend_slope; c_peptide_peak_count_above_std; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+SVM_linear,2,8,Rat8,diabetic,healthy,False,3,corr_insulin_c_peptide; glucagon_auc_glucose_corrected; insulin_glucose_correlation_pvalue
+SVM_linear,2,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; insulin_glucose_peak_efficiency; glucose_avg_mM
+SVM_linear,3,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_basic_range_raw_pM
+SVM_linear,3,2,Rat2,healthy,healthy,True,5,insulin_glucose_corrected_5p6; c_peptide_kinetics_peak_count; glucose_avg_mM; c_peptide_osc_signal_entropy; c_peptide_auc_glucose_efficiency
+SVM_linear,3,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_peak_total_excursion
+SVM_linear,3,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_glucose_corrected_5p6; beta_cell_insulin_cpeptide_correlation; c_peptide_basic_range_raw_pM
+SVM_linear,3,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; corr_insulin_c_peptide; glucagon_auc_glucose_corrected; corr_insulin_glucagon_partial; c_peptide_basic_range_raw_pM
+SVM_linear,3,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_osc_zero_crossings; c_peptide_glucose_corrected_5p6
+SVM_linear,3,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope; glucagon_osc_pattern_regularity
+SVM_linear,3,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_auc_glucose_efficiency
+SVM_linear,3,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_efficiency; c_peptide_auc_above_baseline; insulin_rate_mean_absolute
+SVM_linear,4,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_variability
+SVM_linear,4,2,Rat2,healthy,pre-diabetic,False,5,insulin_glucose_corrected_5p6; glucagon_osc_rhythmicity_index; glucose_avg_mM; c_peptide_basic_range_raw_pM; c_peptide_osc_signal_entropy
+SVM_linear,4,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; insulin_glucose_correlation_pvalue; glucagon_glucose_efficiency
+SVM_linear,4,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; corr_insulin_c_peptide
+SVM_linear,4,5,Rat5,pre-diabetic,pre-diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_glucose_corrected_5p6; glucagon_osc_frequency
+SVM_linear,4,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_osc_signal_entropy; c_peptide_glucose_corrected_5p6; c_peptide_osc_frequency; glucose_avg_mM
+SVM_linear,4,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_frequency; beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope
+SVM_linear,4,8,Rat8,diabetic,diabetic,True,3,c_peptide_peak_total_excursion; glucose_avg_mM; insulin_rate_trend_r_squared
+SVM_linear,4,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_glucose_peak_efficiency; c_peptide_basic_range_raw_pM
+SVM_linear,5,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_variability; c_peptide_osc_signal_entropy; insulin_peak_total_excursion
+SVM_linear,5,2,Rat2,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_peak_count_above_std; glucagon_osc_rhythmicity_index; c_peptide_basic_range_raw_pM
+SVM_linear,5,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_glucose_corrected_5p6
+SVM_linear,5,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_peak_total_excursion
+SVM_linear,5,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; c_peptide_osc_signal_entropy; beta_cell_insulin_cpeptide_correlation; glucagon_glucose_efficiency
+SVM_linear,5,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM
+SVM_linear,5,7,Rat7,diabetic,diabetic,True,5,insulin_rate_trend_slope; glucose_avg_mM; corr_insulin_c_peptide; c_peptide_peak_total_excursion; c_peptide_peak_count_above_std
+SVM_linear,5,8,Rat8,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; glucagon_glucose_efficiency
+SVM_linear,5,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_basic_range_raw_pM; corr_c_peptide_glucagon_pvalue
+SVM_linear,6,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_mean_absolute; c_peptide_rate_trend_slope; c_peptide_osc_signal_entropy
+SVM_linear,6,2,Rat2,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_glucose_peak_efficiency; c_peptide_peak_frequency; c_peptide_auc_above_baseline; glucagon_osc_rhythmicity_index
+SVM_linear,6,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_peak_total_excursion; c_peptide_rate_max_decrease; corr_c_peptide_glucagon_pvalue
+SVM_linear,6,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+SVM_linear,6,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_signal_entropy
+SVM_linear,6,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM
+SVM_linear,6,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+SVM_linear,6,8,Rat8,diabetic,healthy,False,5,beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_corrected; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy; insulin_rate_trend_r_squared
+SVM_linear,6,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_osc_signal_entropy; insulin_auc_glucose_efficiency
+SVM_linear,7,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_auc_above_baseline; insulin_osc_signal_entropy; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+SVM_linear,7,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count
+SVM_linear,7,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_osc_signal_entropy
+SVM_linear,7,4,Rat4,pre-diabetic,healthy,False,3,glucagon_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_efficiency
+SVM_linear,7,5,Rat5,pre-diabetic,pre-diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_auc_above_baseline; corr_c_peptide_glucagon_pvalue; beta_cell_insulin_cpeptide_correlation
+SVM_linear,7,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM
+SVM_linear,7,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_peak_total_excursion
+SVM_linear,7,8,Rat8,diabetic,healthy,False,3,glucagon_auc_glucose_corrected; corr_insulin_c_peptide; insulin_glucose_correlation_pvalue
+SVM_linear,7,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+SVM_linear,8,1,Rat1,healthy,healthy,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; c_peptide_osc_frequency; insulin_osc_signal_entropy; beta_cell_insulin_cpeptide_correlation
+SVM_linear,8,2,Rat2,healthy,pre-diabetic,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_osc_rhythmicity_index; glucagon_glucose_corrected_5p6
+SVM_linear,8,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; insulin_glucose_correlation_pvalue; c_peptide_peak_total_excursion
+SVM_linear,8,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; insulin_kinetics_mean_decline_rate; glucagon_auc_above_baseline
+SVM_linear,8,5,Rat5,pre-diabetic,healthy,False,3,glucose_avg_mM; c_peptide_kinetics_peak_count; c_peptide_basic_range_raw_pM
+SVM_linear,8,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM
+SVM_linear,8,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_kinetics_peak_count; c_peptide_peak_total_excursion
+SVM_linear,8,8,Rat8,diabetic,healthy,False,3,corr_insulin_c_peptide; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6
+SVM_linear,8,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_peak_total_excursion; insulin_auc_glucose_corrected
+SVM_linear,9,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_auc_above_baseline
+SVM_linear,9,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_auc_above_baseline; c_peptide_kinetics_peak_count; glucagon_auc_glucose_efficiency
+SVM_linear,9,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; glucose_avg_mM; insulin_glucose_correlation_pvalue
+SVM_linear,9,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+SVM_linear,9,5,Rat5,pre-diabetic,pre-diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_glucose_corrected_5p6
+SVM_linear,9,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; c_peptide_kinetics_mean_rise_time
+SVM_linear,9,7,Rat7,diabetic,healthy,False,5,corr_insulin_c_peptide; c_peptide_osc_signal_entropy; insulin_rate_trend_slope; c_peptide_kinetics_peak_count; c_peptide_peak_total_excursion
+SVM_linear,9,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; glucose_avg_mM
+SVM_linear,9,9,Rat9,diabetic,healthy,False,5,insulin_glucose_peak_efficiency; corr_c_peptide_glucagon_pvalue; c_peptide_osc_signal_entropy; insulin_glucose_efficiency; c_peptide_peak_total_excursion
+SVM_linear,10,1,Rat1,healthy,diabetic,False,3,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; glucose_avg_mM
+SVM_linear,10,2,Rat2,healthy,diabetic,False,3,c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; insulin_glucose_efficiency
+SVM_linear,10,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; glucagon_auc_glucose_efficiency
+SVM_linear,10,4,Rat4,pre-diabetic,healthy,False,5,glucagon_glucose_peak_efficiency; glucose_avg_mM; c_peptide_basic_range_raw_pM; insulin_glucose_sensitivity; glucagon_auc_glucose_corrected
+SVM_linear,10,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_peak_total_excursion
+SVM_linear,10,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_zero_crossings; glucose_avg_mM; c_peptide_glucose_corrected_5p6
+SVM_linear,10,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_signal_entropy; glucagon_osc_pattern_regularity
+SVM_linear,10,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_corrected_5p6; insulin_glucose_correlation_pvalue; glucose_avg_mM
+SVM_linear,10,9,Rat9,diabetic,healthy,False,3,c_peptide_peak_total_excursion; glucose_avg_mM; c_peptide_osc_signal_entropy
+SVM_linear,11,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_zero_crossings; insulin_rate_variability; beta_cell_insulin_cpeptide_correlation
+SVM_linear,11,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count
+SVM_linear,11,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; c_peptide_rate_max_decrease; c_peptide_osc_signal_entropy
+SVM_linear,11,4,Rat4,pre-diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; glucagon_auc_glucose_corrected
+SVM_linear,11,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_efficiency; corr_c_peptide_glucagon_pvalue; c_peptide_auc_above_baseline
+SVM_linear,11,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_glucose_corrected_5p6
+SVM_linear,11,7,Rat7,diabetic,diabetic,True,3,corr_insulin_c_peptide; c_peptide_osc_frequency; insulin_rate_trend_slope
+SVM_linear,11,8,Rat8,diabetic,diabetic,True,3,insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; glucose_avg_mM
+SVM_linear,11,9,Rat9,diabetic,diabetic,True,3,c_peptide_osc_signal_entropy; insulin_auc_glucose_efficiency; c_peptide_osc_frequency
+SVM_linear,12,1,Rat1,healthy,diabetic,False,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_variability; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+SVM_linear,12,2,Rat2,healthy,healthy,True,5,glucagon_glucose_efficiency; c_peptide_peak_frequency; insulin_auc_glucose_corrected; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation
+SVM_linear,12,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; c_peptide_kinetics_mean_decline_rate
+SVM_linear,12,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+SVM_linear,12,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_basic_range_raw_pM
+SVM_linear,12,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy
+SVM_linear,12,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_signal_entropy; c_peptide_kinetics_peak_count
+SVM_linear,12,8,Rat8,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy
+SVM_linear,12,9,Rat9,diabetic,healthy,False,3,insulin_glucose_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+SVM_linear,13,1,Rat1,healthy,diabetic,False,5,beta_cell_insulin_cpeptide_correlation; glucagon_kinetics_mean_rise_time; insulin_auc_above_baseline; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+SVM_linear,13,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; c_peptide_peak_count_above_std; insulin_auc_glucose_corrected
+SVM_linear,13,3,Rat3,healthy,healthy,True,5,c_peptide_peak_total_excursion; c_peptide_kinetics_mean_decline_time; c_peptide_kinetics_mean_decline_rate; c_peptide_osc_frequency; glucagon_glucose_efficiency
+SVM_linear,13,4,Rat4,pre-diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; glucagon_auc_glucose_corrected
+SVM_linear,13,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_kinetics_peak_frequency
+SVM_linear,13,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_frequency; c_peptide_osc_signal_entropy; c_peptide_auc_glucose_corrected
+SVM_linear,13,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_zero_crossings; insulin_kinetics_mean_decline_rate
+SVM_linear,13,8,Rat8,diabetic,healthy,False,3,glucagon_glucose_efficiency; beta_cell_insulin_cpeptide_correlation; c_peptide_kinetics_mean_decline_time
+SVM_linear,13,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_glucose_efficiency; insulin_glucose_corrected_5p6; corr_c_peptide_glucagon_pvalue
+SVM_linear,14,1,Rat1,healthy,diabetic,False,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_osc_zero_crossings; insulin_auc_above_baseline; corr_insulin_c_peptide
+SVM_linear,14,2,Rat2,healthy,healthy,True,3,insulin_glucose_peak_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+SVM_linear,14,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_basic_range_raw_pM
+SVM_linear,14,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_corrected
+SVM_linear,14,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; c_peptide_peak_total_excursion; beta_cell_insulin_cpeptide_correlation
+SVM_linear,14,6,Rat6,pre-diabetic,healthy,False,3,c_peptide_osc_zero_crossings; c_peptide_osc_signal_entropy; glucose_avg_mM
+SVM_linear,14,7,Rat7,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope; c_peptide_kinetics_peak_frequency
+SVM_linear,14,8,Rat8,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy; glucagon_auc_glucose_corrected
+SVM_linear,14,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_glucose_peak_efficiency
+SVM_linear,15,1,Rat1,healthy,healthy,True,3,glucose_avg_mM; insulin_basic_range_raw_pM; c_peptide_auc_above_baseline
+SVM_linear,15,2,Rat2,healthy,pre-diabetic,False,5,insulin_auc_glucose_corrected; glucose_avg_mM; c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; glucagon_auc_glucose_efficiency
+SVM_linear,15,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_rate_max_decrease
+SVM_linear,15,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_rate_max_decrease; glucagon_glucose_efficiency; glucagon_peak_max_prominence
+SVM_linear,15,5,Rat5,pre-diabetic,healthy,False,3,glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_kinetics_mean_rise_time
+SVM_linear,15,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM; corr_insulin_c_peptide; insulin_kinetics_peak_count
+SVM_linear,15,7,Rat7,diabetic,healthy,False,3,corr_insulin_c_peptide; insulin_rate_trend_slope; c_peptide_peak_count_above_std
+SVM_linear,15,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation
+SVM_linear,15,9,Rat9,diabetic,healthy,False,3,insulin_auc_glucose_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+SVM_linear,16,1,Rat1,healthy,healthy,True,5,corr_insulin_c_peptide; glucose_avg_mM; corr_insulin_c_peptide_significant; insulin_rate_variability; c_peptide_auc_above_baseline
+SVM_linear,16,2,Rat2,healthy,diabetic,False,3,glucose_avg_mM; insulin_glucose_efficiency; glucagon_osc_rhythmicity_index
+SVM_linear,16,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_correlation_pvalue
+SVM_linear,16,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_responsiveness
+SVM_linear,16,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucagon_glucose_corrected_5p6; corr_c_peptide_glucagon_pvalue; beta_cell_insulin_cpeptide_correlation
+SVM_linear,16,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM
+SVM_linear,16,7,Rat7,diabetic,diabetic,True,5,insulin_rate_trend_slope; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; glucagon_osc_rhythmicity_index; glucagon_glucose_efficiency
+SVM_linear,16,8,Rat8,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; insulin_glucose_correlation_pvalue; c_peptide_peak_total_excursion; corr_insulin_c_peptide; c_peptide_kinetics_mean_decline_time
+SVM_linear,16,9,Rat9,diabetic,healthy,False,3,c_peptide_peak_total_excursion; glucose_avg_mM; c_peptide_osc_signal_entropy
+SVM_linear,17,1,Rat1,healthy,healthy,True,3,glucose_avg_mM; corr_insulin_c_peptide; insulin_rate_variability
+SVM_linear,17,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_peak_count_above_std; c_peptide_osc_signal_entropy; insulin_auc_glucose_corrected
+SVM_linear,17,3,Rat3,healthy,diabetic,False,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_rate_max_decrease; glucagon_auc_glucose_efficiency; c_peptide_kinetics_mean_decline_time
+SVM_linear,17,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_glucose_responsiveness
+SVM_linear,17,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_corrected; glucagon_kinetics_mean_rise_time
+SVM_linear,17,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_zero_crossings; c_peptide_glucose_efficiency; glucagon_auc_glucose_efficiency
+SVM_linear,17,7,Rat7,diabetic,diabetic,True,3,corr_insulin_c_peptide; c_peptide_osc_frequency; insulin_rate_trend_slope
+SVM_linear,17,8,Rat8,diabetic,healthy,False,5,corr_insulin_c_peptide; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy; c_peptide_auc_above_baseline; beta_cell_insulin_cpeptide_correlation
+SVM_linear,17,9,Rat9,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+SVM_linear,18,1,Rat1,healthy,healthy,True,5,corr_insulin_c_peptide; insulin_auc_above_baseline; glucose_avg_mM; c_peptide_osc_signal_entropy; c_peptide_auc_above_baseline
+SVM_linear,18,2,Rat2,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_glucose_peak_efficiency; c_peptide_peak_count_above_std; glucagon_osc_rhythmicity_index; c_peptide_peak_total_excursion
+SVM_linear,18,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; glucagon_auc_glucose_efficiency
+SVM_linear,18,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_glucose_responsiveness
+SVM_linear,18,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_auc_above_baseline
+SVM_linear,18,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM
+SVM_linear,18,7,Rat7,diabetic,healthy,False,3,insulin_rate_trend_slope; beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy
+SVM_linear,18,8,Rat8,diabetic,diabetic,True,3,insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; glucose_avg_mM
+SVM_linear,18,9,Rat9,diabetic,healthy,False,5,glucose_avg_mM; insulin_auc_glucose_efficiency; c_peptide_glucose_efficiency; c_peptide_auc_above_baseline; insulin_glucose_peak_efficiency
+SVM_linear,19,1,Rat1,healthy,diabetic,False,5,beta_cell_insulin_cpeptide_correlation; c_peptide_rate_trend_slope; insulin_auc_above_baseline; glucagon_glucose_corrected_5p6; c_peptide_osc_frequency
+SVM_linear,19,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_auc_glucose_efficiency; c_peptide_peak_count_above_std; c_peptide_osc_signal_entropy; c_peptide_glucose_corrected_5p6
+SVM_linear,19,3,Rat3,healthy,healthy,True,5,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; c_peptide_rate_max_decrease; c_peptide_osc_signal_entropy; glucagon_glucose_corrected_5p6
+SVM_linear,19,4,Rat4,pre-diabetic,healthy,False,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; insulin_glucose_responsiveness; glucagon_glucose_peak_efficiency; insulin_kinetics_mean_decline_rate
+SVM_linear,19,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_peak_total_excursion
+SVM_linear,19,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; insulin_kinetics_peak_count
+SVM_linear,19,7,Rat7,diabetic,diabetic,True,3,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_trend_slope
+SVM_linear,19,8,Rat8,diabetic,healthy,False,5,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; c_peptide_kinetics_mean_decline_time; c_peptide_osc_signal_entropy
+SVM_linear,19,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_auc_glucose_corrected; glucagon_auc_glucose_corrected
+SVM_linear,20,1,Rat1,healthy,healthy,True,5,glucose_avg_mM; corr_insulin_c_peptide; insulin_auc_above_baseline; c_peptide_auc_above_baseline; c_peptide_osc_signal_entropy
+SVM_linear,20,2,Rat2,healthy,pre-diabetic,False,5,insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; glucagon_auc_glucose_efficiency; glucose_avg_mM
+SVM_linear,20,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; glucose_avg_mM; c_peptide_kinetics_mean_decline_rate
+SVM_linear,20,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucagon_rate_max_decrease; glucose_avg_mM
+SVM_linear,20,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_kinetics_peak_frequency
+SVM_linear,20,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_auc_glucose_corrected; c_peptide_osc_zero_crossings
+SVM_linear,20,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_frequency; c_peptide_peak_total_excursion
+SVM_linear,20,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_frequency
+SVM_linear,20,9,Rat9,diabetic,diabetic,True,5,glucose_avg_mM; c_peptide_peak_total_excursion; insulin_glucose_corrected_5p6; c_peptide_osc_frequency; c_peptide_osc_signal_entropy
+KNN,0,1,Rat1,healthy,healthy,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_peak_total_excursion; c_peptide_osc_zero_crossings; corr_insulin_c_peptide
+KNN,0,2,Rat2,healthy,healthy,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_corrected_5p6; glucagon_auc_glucose_corrected; c_peptide_glucose_efficiency
+KNN,0,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_rate_max_decrease
+KNN,0,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_peak_total_excursion
+KNN,0,5,Rat5,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_auc_above_baseline; glucagon_kinetics_peak_count
+KNN,0,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; glucose_avg_mM; corr_c_peptide_glucagon_significant; c_peptide_glucose_efficiency; c_peptide_osc_frequency
+KNN,0,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_frequency; c_peptide_osc_signal_entropy
+KNN,0,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_glucose_corrected_5p6
+KNN,0,9,Rat9,diabetic,diabetic,True,3,insulin_glucose_peak_efficiency; c_peptide_osc_signal_entropy; c_peptide_osc_frequency
+KNN,1,1,Rat1,healthy,diabetic,False,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+KNN,1,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_peak_frequency
+KNN,1,3,Rat3,healthy,healthy,True,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_rate_max_decrease; insulin_glucose_correlation_pvalue; glucagon_auc_glucose_corrected
+KNN,1,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_efficiency; glucagon_rate_max_decrease; glucagon_glucose_corrected_5p6; glucose_avg_mM; glucagon_auc_glucose_corrected
+KNN,1,5,Rat5,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_signal_entropy; glucose_avg_mM; corr_insulin_c_peptide
+KNN,1,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_frequency; corr_insulin_c_peptide
+KNN,1,7,Rat7,diabetic,diabetic,True,3,glucose_avg_mM; glucagon_auc_glucose_efficiency; insulin_rate_trend_slope
+KNN,1,8,Rat8,diabetic,diabetic,True,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_rate_trend_r_squared; corr_insulin_c_peptide; glucagon_glucose_efficiency
+KNN,1,9,Rat9,diabetic,diabetic,True,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+KNN,2,1,Rat1,healthy,diabetic,False,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+KNN,2,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_kinetics_peak_count; c_peptide_auc_above_baseline; c_peptide_peak_count_above_std
+KNN,2,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_efficiency
+KNN,2,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+KNN,2,5,Rat5,pre-diabetic,pre-diabetic,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; glucagon_auc_glucose_efficiency
+KNN,2,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_zero_crossings; c_peptide_auc_glucose_corrected
+KNN,2,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; insulin_rate_trend_slope; c_peptide_peak_count_above_std; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+KNN,2,8,Rat8,diabetic,healthy,False,3,corr_insulin_c_peptide; glucagon_auc_glucose_corrected; insulin_glucose_correlation_pvalue
+KNN,2,9,Rat9,diabetic,diabetic,True,3,c_peptide_osc_signal_entropy; insulin_glucose_peak_efficiency; glucose_avg_mM
+KNN,3,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_basic_range_raw_pM
+KNN,3,2,Rat2,healthy,healthy,True,3,insulin_glucose_corrected_5p6; c_peptide_kinetics_peak_count; glucose_avg_mM
+KNN,3,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_peak_total_excursion
+KNN,3,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_glucose_corrected_5p6
+KNN,3,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; glucagon_auc_glucose_corrected
+KNN,3,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_osc_zero_crossings; c_peptide_glucose_corrected_5p6
+KNN,3,7,Rat7,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope; glucagon_osc_pattern_regularity
+KNN,3,8,Rat8,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_auc_glucose_efficiency
+KNN,3,9,Rat9,diabetic,diabetic,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_efficiency; c_peptide_auc_above_baseline; insulin_rate_mean_absolute
+KNN,4,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_variability
+KNN,4,2,Rat2,healthy,healthy,True,5,insulin_glucose_corrected_5p6; glucagon_osc_rhythmicity_index; glucose_avg_mM; c_peptide_basic_range_raw_pM; c_peptide_osc_signal_entropy
+KNN,4,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; insulin_glucose_correlation_pvalue; glucagon_glucose_efficiency
+KNN,4,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; corr_insulin_c_peptide
+KNN,4,5,Rat5,pre-diabetic,pre-diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_glucose_corrected_5p6; glucagon_osc_frequency
+KNN,4,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_osc_signal_entropy; c_peptide_glucose_corrected_5p6; c_peptide_osc_frequency; glucose_avg_mM
+KNN,4,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_frequency; beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope
+KNN,4,8,Rat8,diabetic,diabetic,True,3,c_peptide_peak_total_excursion; glucose_avg_mM; insulin_rate_trend_r_squared
+KNN,4,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_glucose_peak_efficiency; c_peptide_basic_range_raw_pM
+KNN,5,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_variability; c_peptide_osc_signal_entropy; insulin_peak_total_excursion
+KNN,5,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_peak_count_above_std; glucagon_osc_rhythmicity_index; c_peptide_basic_range_raw_pM
+KNN,5,3,Rat3,healthy,pre-diabetic,False,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_glucose_corrected_5p6; corr_c_peptide_glucagon_significant; c_peptide_peak_total_excursion
+KNN,5,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; c_peptide_peak_total_excursion
+KNN,5,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; c_peptide_osc_signal_entropy; beta_cell_insulin_cpeptide_correlation; glucagon_glucose_efficiency
+KNN,5,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_glucose_corrected_5p6
+KNN,5,7,Rat7,diabetic,diabetic,True,5,insulin_rate_trend_slope; glucose_avg_mM; corr_insulin_c_peptide; c_peptide_peak_total_excursion; c_peptide_peak_count_above_std
+KNN,5,8,Rat8,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; glucagon_glucose_efficiency
+KNN,5,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_basic_range_raw_pM; corr_c_peptide_glucagon_pvalue
+KNN,6,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_mean_absolute; c_peptide_rate_trend_slope; c_peptide_osc_signal_entropy
+KNN,6,2,Rat2,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_glucose_peak_efficiency; c_peptide_peak_frequency; c_peptide_auc_above_baseline; glucagon_osc_rhythmicity_index
+KNN,6,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_peak_total_excursion; c_peptide_rate_max_decrease; corr_c_peptide_glucagon_pvalue
+KNN,6,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+KNN,6,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_osc_signal_entropy
+KNN,6,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM; glucagon_auc_glucose_corrected; c_peptide_osc_frequency
+KNN,6,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+KNN,6,8,Rat8,diabetic,healthy,False,5,beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_corrected; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy; insulin_rate_trend_r_squared
+KNN,6,9,Rat9,diabetic,diabetic,True,3,glucose_avg_mM; c_peptide_osc_signal_entropy; insulin_auc_glucose_efficiency
+KNN,7,1,Rat1,healthy,diabetic,False,5,corr_insulin_c_peptide; c_peptide_auc_above_baseline; insulin_osc_signal_entropy; c_peptide_osc_signal_entropy; c_peptide_osc_zero_crossings
+KNN,7,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count
+KNN,7,3,Rat3,healthy,healthy,True,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_osc_signal_entropy; c_peptide_kinetics_rise_decline_ratio; glucagon_auc_glucose_corrected
+KNN,7,4,Rat4,pre-diabetic,healthy,False,5,glucagon_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_efficiency; corr_insulin_c_peptide; insulin_kinetics_mean_decline_rate
+KNN,7,5,Rat5,pre-diabetic,pre-diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_auc_above_baseline; corr_c_peptide_glucagon_pvalue; beta_cell_insulin_cpeptide_correlation
+KNN,7,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_zero_crossings; c_peptide_osc_signal_entropy
+KNN,7,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_peak_total_excursion; c_peptide_osc_signal_entropy; c_peptide_kinetics_peak_count
+KNN,7,8,Rat8,diabetic,healthy,False,3,glucagon_auc_glucose_corrected; corr_insulin_c_peptide; insulin_glucose_correlation_pvalue
+KNN,7,9,Rat9,diabetic,diabetic,True,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+KNN,8,1,Rat1,healthy,healthy,True,5,glucose_avg_mM; c_peptide_auc_above_baseline; c_peptide_osc_frequency; insulin_osc_signal_entropy; beta_cell_insulin_cpeptide_correlation
+KNN,8,2,Rat2,healthy,healthy,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_osc_rhythmicity_index; glucagon_glucose_corrected_5p6
+KNN,8,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_efficiency; insulin_glucose_correlation_pvalue; c_peptide_peak_total_excursion
+KNN,8,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; insulin_kinetics_mean_decline_rate; glucagon_auc_above_baseline
+KNN,8,5,Rat5,pre-diabetic,healthy,False,5,glucose_avg_mM; c_peptide_kinetics_peak_count; c_peptide_basic_range_raw_pM; corr_insulin_glucagon_partial; glucagon_glucose_corrected_5p6
+KNN,8,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM
+KNN,8,7,Rat7,diabetic,diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope
+KNN,8,8,Rat8,diabetic,healthy,False,3,corr_insulin_c_peptide; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6
+KNN,8,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; c_peptide_peak_total_excursion; insulin_auc_glucose_corrected
+KNN,9,1,Rat1,healthy,healthy,True,3,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_auc_above_baseline
+KNN,9,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_auc_above_baseline; c_peptide_kinetics_peak_count; glucagon_auc_glucose_efficiency
+KNN,9,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; glucose_avg_mM; insulin_glucose_correlation_pvalue
+KNN,9,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+KNN,9,5,Rat5,pre-diabetic,pre-diabetic,True,3,corr_insulin_c_peptide; glucose_avg_mM; glucagon_glucose_corrected_5p6
+KNN,9,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; c_peptide_kinetics_mean_rise_time
+KNN,9,7,Rat7,diabetic,healthy,False,5,corr_insulin_c_peptide; c_peptide_osc_signal_entropy; insulin_rate_trend_slope; c_peptide_kinetics_peak_count; c_peptide_peak_total_excursion
+KNN,9,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; glucose_avg_mM
+KNN,9,9,Rat9,diabetic,healthy,False,5,insulin_glucose_peak_efficiency; corr_c_peptide_glucagon_pvalue; c_peptide_osc_signal_entropy; insulin_glucose_efficiency; c_peptide_peak_total_excursion
+KNN,10,1,Rat1,healthy,healthy,True,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; glucose_avg_mM; c_peptide_auc_above_baseline; insulin_rate_mean_absolute
+KNN,10,2,Rat2,healthy,pre-diabetic,False,3,c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; insulin_glucose_efficiency
+KNN,10,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; glucagon_auc_glucose_efficiency
+KNN,10,4,Rat4,pre-diabetic,healthy,False,3,glucagon_glucose_peak_efficiency; glucose_avg_mM; c_peptide_basic_range_raw_pM
+KNN,10,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_peak_total_excursion; corr_c_peptide_glucagon_pvalue; corr_c_peptide_glucagon
+KNN,10,6,Rat6,pre-diabetic,pre-diabetic,True,3,c_peptide_osc_zero_crossings; glucose_avg_mM; c_peptide_glucose_corrected_5p6
+KNN,10,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_signal_entropy; glucagon_osc_pattern_regularity
+KNN,10,8,Rat8,diabetic,diabetic,True,3,glucagon_glucose_corrected_5p6; insulin_glucose_correlation_pvalue; glucose_avg_mM
+KNN,10,9,Rat9,diabetic,diabetic,True,3,c_peptide_peak_total_excursion; glucose_avg_mM; c_peptide_osc_signal_entropy
+KNN,11,1,Rat1,healthy,diabetic,False,3,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_zero_crossings
+KNN,11,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count; c_peptide_auc_glucose_corrected; corr_insulin_c_peptide
+KNN,11,3,Rat3,healthy,diabetic,False,3,glucagon_glucose_efficiency; c_peptide_rate_max_decrease; c_peptide_osc_signal_entropy
+KNN,11,4,Rat4,pre-diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; glucagon_auc_glucose_corrected
+KNN,11,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; glucagon_auc_glucose_efficiency
+KNN,11,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_glucose_corrected_5p6
+KNN,11,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; c_peptide_osc_frequency; insulin_rate_trend_slope; c_peptide_kinetics_peak_count; c_peptide_peak_total_excursion
+KNN,11,8,Rat8,diabetic,diabetic,True,3,insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; glucose_avg_mM
+KNN,11,9,Rat9,diabetic,diabetic,True,3,c_peptide_osc_signal_entropy; insulin_auc_glucose_efficiency; c_peptide_osc_frequency
+KNN,12,1,Rat1,healthy,healthy,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_variability; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+KNN,12,2,Rat2,healthy,healthy,True,5,glucagon_glucose_efficiency; c_peptide_peak_frequency; insulin_auc_glucose_corrected; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation
+KNN,12,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; c_peptide_kinetics_mean_decline_rate
+KNN,12,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_corrected; glucose_avg_mM; glucagon_rate_max_decrease
+KNN,12,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_basic_range_raw_pM; corr_c_peptide_glucagon_pvalue; glucagon_auc_glucose_efficiency
+KNN,12,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy
+KNN,12,7,Rat7,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_signal_entropy; c_peptide_kinetics_peak_count
+KNN,12,8,Rat8,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy
+KNN,12,9,Rat9,diabetic,healthy,False,5,insulin_glucose_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy; c_peptide_basic_range_raw_pM; corr_c_peptide_glucagon_pvalue
+KNN,13,1,Rat1,healthy,diabetic,False,5,beta_cell_insulin_cpeptide_correlation; glucagon_kinetics_mean_rise_time; insulin_auc_above_baseline; corr_insulin_c_peptide; c_peptide_osc_zero_crossings
+KNN,13,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; c_peptide_peak_count_above_std; insulin_auc_glucose_corrected
+KNN,13,3,Rat3,healthy,diabetic,False,5,c_peptide_peak_total_excursion; c_peptide_kinetics_mean_decline_time; c_peptide_kinetics_mean_decline_rate; c_peptide_osc_frequency; glucagon_glucose_efficiency
+KNN,13,4,Rat4,pre-diabetic,healthy,False,3,c_peptide_osc_signal_entropy; glucose_avg_mM; glucagon_auc_glucose_corrected
+KNN,13,5,Rat5,pre-diabetic,healthy,False,5,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_kinetics_peak_frequency; c_peptide_auc_above_baseline; corr_c_peptide_glucagon_pvalue
+KNN,13,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_osc_signal_entropy; c_peptide_auc_glucose_corrected; glucose_avg_mM; c_peptide_osc_zero_crossings
+KNN,13,7,Rat7,diabetic,diabetic,True,3,beta_cell_insulin_cpeptide_correlation; c_peptide_osc_zero_crossings; insulin_kinetics_mean_decline_rate
+KNN,13,8,Rat8,diabetic,healthy,False,5,glucagon_glucose_efficiency; beta_cell_insulin_cpeptide_correlation; c_peptide_kinetics_mean_decline_time; insulin_glucose_correlation_pvalue; c_peptide_basic_range_raw_pM
+KNN,13,9,Rat9,diabetic,healthy,False,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_glucose_efficiency; insulin_glucose_corrected_5p6; corr_c_peptide_glucagon_pvalue
+KNN,14,1,Rat1,healthy,healthy,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_osc_zero_crossings; insulin_auc_above_baseline; corr_insulin_c_peptide
+KNN,14,2,Rat2,healthy,healthy,True,3,insulin_glucose_peak_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+KNN,14,3,Rat3,healthy,healthy,True,3,glucagon_glucose_corrected_5p6; glucose_avg_mM; c_peptide_basic_range_raw_pM
+KNN,14,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_auc_glucose_corrected
+KNN,14,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; c_peptide_peak_total_excursion; beta_cell_insulin_cpeptide_correlation
+KNN,14,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_osc_frequency; c_peptide_glucose_efficiency
+KNN,14,7,Rat7,diabetic,healthy,False,3,beta_cell_insulin_cpeptide_correlation; insulin_rate_trend_slope; c_peptide_kinetics_peak_frequency
+KNN,14,8,Rat8,diabetic,diabetic,True,5,beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy; glucagon_auc_glucose_corrected
+KNN,14,9,Rat9,diabetic,diabetic,True,5,c_peptide_osc_signal_entropy; glucose_avg_mM; c_peptide_glucose_peak_efficiency; insulin_rate_mean_absolute; insulin_glucose_efficiency
+KNN,15,1,Rat1,healthy,pre-diabetic,False,5,glucose_avg_mM; insulin_basic_range_raw_pM; c_peptide_auc_above_baseline; c_peptide_osc_signal_entropy; glucagon_kinetics_mean_rise_time
+KNN,15,2,Rat2,healthy,healthy,True,5,insulin_auc_glucose_corrected; glucose_avg_mM; c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; glucagon_auc_glucose_efficiency
+KNN,15,3,Rat3,healthy,healthy,True,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_rate_max_decrease; insulin_glucose_correlation_pvalue; beta_cell_insulin_cpeptide_correlation
+KNN,15,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_efficiency; glucose_avg_mM; glucagon_rate_max_decrease; glucagon_glucose_efficiency; glucagon_peak_max_prominence
+KNN,15,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; c_peptide_auc_above_baseline; glucagon_kinetics_mean_rise_time
+KNN,15,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM; corr_insulin_c_peptide; insulin_kinetics_peak_count
+KNN,15,7,Rat7,diabetic,healthy,False,3,corr_insulin_c_peptide; insulin_rate_trend_slope; c_peptide_peak_count_above_std
+KNN,15,8,Rat8,diabetic,diabetic,True,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; glucagon_basic_max_raw_pM; c_peptide_osc_signal_entropy
+KNN,15,9,Rat9,diabetic,diabetic,True,3,insulin_auc_glucose_efficiency; glucose_avg_mM; c_peptide_osc_signal_entropy
+KNN,16,1,Rat1,healthy,healthy,True,5,corr_insulin_c_peptide; glucose_avg_mM; corr_insulin_c_peptide_significant; insulin_rate_variability; c_peptide_auc_above_baseline
+KNN,16,2,Rat2,healthy,pre-diabetic,False,3,glucose_avg_mM; insulin_glucose_efficiency; glucagon_osc_rhythmicity_index
+KNN,16,3,Rat3,healthy,healthy,True,3,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_correlation_pvalue
+KNN,16,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_corrected; glucose_avg_mM; insulin_glucose_responsiveness; corr_insulin_c_peptide_pvalue; insulin_glucose_peak_efficiency
+KNN,16,5,Rat5,pre-diabetic,pre-diabetic,True,5,glucagon_glucose_corrected_5p6; corr_c_peptide_glucagon_pvalue; beta_cell_insulin_cpeptide_correlation; glucose_avg_mM; c_peptide_osc_signal_entropy
+KNN,16,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_frequency; c_peptide_auc_above_baseline; glucose_avg_mM; c_peptide_osc_zero_crossings; beta_cell_insulin_cpeptide_correlation
+KNN,16,7,Rat7,diabetic,diabetic,True,5,insulin_rate_trend_slope; glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; glucagon_osc_rhythmicity_index; glucagon_glucose_efficiency
+KNN,16,8,Rat8,diabetic,healthy,False,3,c_peptide_osc_signal_entropy; insulin_glucose_correlation_pvalue; c_peptide_peak_total_excursion
+KNN,16,9,Rat9,diabetic,diabetic,True,3,c_peptide_peak_total_excursion; glucose_avg_mM; c_peptide_osc_signal_entropy
+KNN,17,1,Rat1,healthy,healthy,True,3,glucose_avg_mM; corr_insulin_c_peptide; insulin_rate_variability
+KNN,17,2,Rat2,healthy,healthy,True,3,glucose_avg_mM; insulin_glucose_corrected_5p6; c_peptide_peak_count_above_std
+KNN,17,3,Rat3,healthy,diabetic,False,5,glucagon_auc_glucose_corrected; glucose_avg_mM; c_peptide_rate_max_decrease; glucagon_auc_glucose_efficiency; c_peptide_kinetics_mean_decline_time
+KNN,17,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_glucose_responsiveness
+KNN,17,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; c_peptide_auc_above_baseline; beta_cell_insulin_cpeptide_correlation
+KNN,17,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_glucose_efficiency; glucagon_auc_glucose_efficiency; c_peptide_osc_frequency; glucose_avg_mM
+KNN,17,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; c_peptide_osc_frequency; insulin_rate_trend_slope; insulin_kinetics_mean_decline_rate; glucose_avg_mM
+KNN,17,8,Rat8,diabetic,healthy,False,5,corr_insulin_c_peptide; insulin_glucose_correlation_pvalue; c_peptide_osc_signal_entropy; c_peptide_auc_above_baseline; beta_cell_insulin_cpeptide_correlation
+KNN,17,9,Rat9,diabetic,diabetic,True,3,c_peptide_osc_signal_entropy; glucose_avg_mM; insulin_glucose_peak_efficiency
+KNN,18,1,Rat1,healthy,healthy,True,5,corr_insulin_c_peptide; insulin_auc_above_baseline; glucose_avg_mM; c_peptide_osc_signal_entropy; c_peptide_auc_above_baseline
+KNN,18,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_glucose_peak_efficiency; c_peptide_peak_count_above_std; glucagon_osc_rhythmicity_index; c_peptide_peak_total_excursion
+KNN,18,3,Rat3,healthy,healthy,True,3,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; glucagon_auc_glucose_efficiency
+KNN,18,4,Rat4,pre-diabetic,healthy,False,3,glucagon_auc_glucose_efficiency; glucose_avg_mM; insulin_glucose_responsiveness
+KNN,18,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; corr_insulin_c_peptide; c_peptide_auc_above_baseline
+KNN,18,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_zero_crossings; glucose_avg_mM; corr_insulin_c_peptide; c_peptide_auc_glucose_efficiency
+KNN,18,7,Rat7,diabetic,diabetic,True,3,insulin_rate_trend_slope; beta_cell_insulin_cpeptide_correlation; c_peptide_osc_signal_entropy
+KNN,18,8,Rat8,diabetic,diabetic,True,3,insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; glucose_avg_mM
+KNN,18,9,Rat9,diabetic,healthy,False,3,glucose_avg_mM; insulin_auc_glucose_efficiency; c_peptide_glucose_efficiency
+KNN,19,1,Rat1,healthy,diabetic,False,5,beta_cell_insulin_cpeptide_correlation; c_peptide_rate_trend_slope; insulin_auc_above_baseline; glucagon_glucose_corrected_5p6; c_peptide_osc_frequency
+KNN,19,2,Rat2,healthy,healthy,True,5,glucose_avg_mM; insulin_auc_glucose_efficiency; c_peptide_peak_count_above_std; c_peptide_osc_signal_entropy; c_peptide_glucose_corrected_5p6
+KNN,19,3,Rat3,healthy,healthy,True,5,glucagon_glucose_efficiency; insulin_glucose_correlation_pvalue; c_peptide_rate_max_decrease; c_peptide_osc_signal_entropy; glucagon_glucose_corrected_5p6
+KNN,19,4,Rat4,pre-diabetic,healthy,False,5,glucagon_glucose_corrected_5p6; glucose_avg_mM; insulin_glucose_responsiveness; glucagon_glucose_peak_efficiency; insulin_kinetics_mean_decline_rate
+KNN,19,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_peak_total_excursion
+KNN,19,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_osc_zero_crossings; c_peptide_auc_above_baseline; insulin_kinetics_peak_count; c_peptide_osc_frequency; c_peptide_auc_glucose_efficiency
+KNN,19,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; c_peptide_osc_zero_crossings; insulin_rate_trend_slope; c_peptide_basic_range_raw_pM; glucose_avg_mM
+KNN,19,8,Rat8,diabetic,healthy,False,5,beta_cell_insulin_cpeptide_correlation; insulin_glucose_correlation_pvalue; glucagon_glucose_corrected_5p6; c_peptide_kinetics_mean_decline_time; c_peptide_osc_signal_entropy
+KNN,19,9,Rat9,diabetic,healthy,False,5,glucose_avg_mM; c_peptide_auc_glucose_corrected; glucagon_auc_glucose_corrected; corr_c_peptide_glucagon_pvalue; insulin_glucose_corrected_5p6
+KNN,20,1,Rat1,healthy,healthy,True,5,glucose_avg_mM; corr_insulin_c_peptide; insulin_auc_above_baseline; c_peptide_auc_above_baseline; c_peptide_osc_signal_entropy
+KNN,20,2,Rat2,healthy,healthy,True,5,insulin_auc_glucose_corrected; c_peptide_kinetics_peak_count; glucagon_osc_rhythmicity_index; glucagon_auc_glucose_efficiency; glucose_avg_mM
+KNN,20,3,Rat3,healthy,diabetic,False,5,glucagon_glucose_efficiency; glucose_avg_mM; c_peptide_kinetics_mean_decline_rate; glucagon_glucose_corrected_5p6; c_peptide_kinetics_mean_decline_time
+KNN,20,4,Rat4,pre-diabetic,healthy,False,5,glucagon_auc_glucose_corrected; glucagon_rate_max_decrease; glucose_avg_mM; glucagon_auc_glucose_efficiency; insulin_kinetics_mean_decline_rate
+KNN,20,5,Rat5,pre-diabetic,pre-diabetic,True,3,glucose_avg_mM; beta_cell_insulin_cpeptide_correlation; c_peptide_kinetics_peak_frequency
+KNN,20,6,Rat6,pre-diabetic,pre-diabetic,True,5,c_peptide_auc_above_baseline; c_peptide_osc_frequency; glucose_avg_mM; c_peptide_auc_glucose_corrected; c_peptide_osc_zero_crossings
+KNN,20,7,Rat7,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; insulin_rate_trend_slope; c_peptide_osc_frequency; c_peptide_peak_total_excursion
+KNN,20,8,Rat8,diabetic,diabetic,True,5,corr_insulin_c_peptide; glucose_avg_mM; c_peptide_osc_frequency; glucagon_auc_glucose_efficiency; c_peptide_basic_range_raw_pM
+KNN,20,9,Rat9,diabetic,diabetic,True,5,glucose_avg_mM; c_peptide_peak_total_excursion; insulin_glucose_corrected_5p6; c_peptide_osc_frequency; c_peptide_osc_signal_entropy
